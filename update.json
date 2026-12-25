@@ -1,0 +1,17 @@
+{
+  "status": 1,
+  "errcode": 0,
+  "error": "",
+  "data": {
+    "isforce": 0,
+    "version": 10600,
+    "content": "2.5.8 修改版：修复检测更新因 GitHub Release 下载地址 302 跳转导致“网络错误”的问题，更新检测改为直连 raw update.json；保留 2.5.7 的启动拦截页修复、移除授权登录入口等改动。",
+    "partner": "",
+    "isgray": 0,
+    "alert_mode": 0,
+    "title": "发现新版本 2.5.8",
+    "url": "https://v4.gh-proxy.org/https://github.com/tackeyxy/KuGouMusic_APK_Downlod/releases/download/v2.5.8/kugou-lite-2.5.5-patched.apk",
+    "hash": "a0280b3364c3b35f75a2515169077656",
+    "pop_page_id": 0
+  }
+}
