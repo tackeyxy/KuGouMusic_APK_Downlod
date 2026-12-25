@@ -4,12 +4,12 @@
   "error": "",
   "data": {
     "isforce": 0,
-    "version": 10602,
-    "content": "测试版本：验证进入 APP 自动弹出升级窗口，以及“暂不升级”忽略当前版本直到下一个新版本。",
+    "version": 10603,
+    "content": "测试下一个新版本：应再次自动弹出升级窗口。",
     "partner": "",
     "isgray": 0,
     "alert_mode": 0,
-    "title": "发现新版本 2.5.10",
+    "title": "发现新版本 2.5.11",
     "url": "https://v4.gh-proxy.org/https://github.com/tackeyxy/KuGouMusic_APK_Downlod/releases/download/v2.5.8/kugou-lite-2.5.5-patched.apk",
     "hash": "a0280b3364c3b35f75a2515169077656",
     "pop_page_id": 0
